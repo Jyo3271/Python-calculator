@@ -1,0 +1,10 @@
+# Python Calculator
+
+A menu-driven command-line calculator written in Python.
+
+## Features
+- Add, subtract, multiply, divide, power and modulus
+- Handles divide-by-zero and invalid input without crashing
+
+## How to run
+python calculator.py
